@@ -12,3 +12,4 @@ python main.py
 
 ## Screenshots
 Screenshots `screenshots` folder mein hain.
+![Output](screenshots/output.png)
